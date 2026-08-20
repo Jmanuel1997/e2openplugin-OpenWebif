@@ -1,9 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Películas",APOCALYPTO
+
+#EXTINF:-1 group-title="Testador IPTV", Gerado por Testador IPTV(PlayStore)
+https://play.google.com/store/apps/details?id=thalles.org.testadoriptv
+
+#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Películas", (ONLINE) APOCALYPTO¹
 https://hlswish.com/stream/Uam5ha98hySQmUc2Dban1w/kjhhiuahiuhgihdf/1787225141/69660420/index-v1-a1.m3u8
-EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Películas",LA MONJA FHD 2018
+
+#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Películas", (ONLINE) APOCALYPTO²
+https://hlswish.com/stream/BHxuLJweZUSeCpE8atA1iQ/kjhhiuahiuhgihdf/1787239214/69660420/master.m3u8
+
+#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Películas", (ONLINE) APOCALYPTO³
+https://hlswish.com/stream/BHxuLJweZUSeCpE8atA1iQ/kjhhiuahiuhgihdf/1787239214/69660420/index-v1-a1.m3u8
+
+#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Películas", (ONLINE) LA MONJA FHD 2018
 https://hlswish.com/stream/6sHIDwPIVWhMnL7QzhKAOA/kjhhiuahiuhgihdf/1787230905/58981158/index-f2-v1-a2.m3u8
-EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Películas",LA MONJA FHD² 2018
+
+#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Películas", (ONLINE) LA MONJA FHD² 2018
 https://hlswish.com/stream/7tF6yhfWZKcEsiOvFAaNEw/kjhhiuahiuhgihdf/1787231051/58981158/index-f2-v1-a2.m3u8
+
