@@ -10,7 +10,7 @@ https://live.amelbatv.co:81/anctvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://aupurtv.co/assets/aupur-BQPNXvlc.png" group-title="COL",AUPUR TELEVISIÓN FHD
 https://canal.aupurtv.co/live/stream/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCSM588p-_y3XCHnmmhtVTEbBMVGjMV9XcmA&s" group-title="COL",BEIN SPORTS Ñ FHD
-http://tuich.lat:2082/SKY49ebvfduerb4734/FcrGRRG6yAKU/3061
+http://magmas.xyz:80/live/2025BertMendoza/7HZW1VSBHQ/145408.m3u8
 #EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-title="COL",BEIN SPORTS XTRA FHD
 http://201.190.41.246:8000/play/a03y/index.m3u8
 #EXTINF:-1 tvg-logo="https://lh3.googleusercontent.com/sitesv/AG8ngQViQ-xTJ7lHne9-Q_gBuWsa6sES1fXqCLFIfbfIlaEBhkUpZBgTYNAcinWTms3T5Sc4T_Ho9oRyx-o9G-zLCB8Q7XAjfNyhYKsqpfq_8w-v-kQfH_Kv4adD7TCDeyzFydcdt4HwWWsBswI2k9a11KeVoB0TilA8JuQVcv5bArY4yzT7IV_giAQFFk5W=w16383" group-title="COL",BENDICIÓN CHANNEL FHD
@@ -39,8 +39,10 @@ https://canal.mediaserver.com.co/live/oracionconson.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/chunks.m3u8
 #EXTINF:-1 tvg-logo="canaltelefamilia.com/wp-content/uploads/2021/02/Logo-Mini2-04.png" group-title="COL",CANAL TELEFAMILIA FHD
 https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
+#EXTINF:-1 tvg-logo="canaltelefamilia.com/wp-content/uploads/2021/02/Logo-Mini2-04.png" group-title="COL",CANAL TELEPALMAR FHD
+https://live.amelbatv.co:81/telepalmar/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/CanalTRO2020.svg/revision/latest?cb=20260227215124&path-prefix=es" group-title="COL",CANAL TRO FHD
-https://liveingesta118.cdnmedia.tv/canaltro2live/smil:live.smil/playlist.m3u8
+http://181.78.8.199:8000/play/a0d9/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6d/TROPlus.png/revision/latest/scale-to-width-down/1200?cb=20210429184855&path-prefix=es" group-title="COL",CANAL TRO + FHD
 https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.canaltv3.com/wp-content/uploads/2025/03/cropped-logo1.jpeg" group-title="COL", CANAL TV3 FHD
@@ -52,7 +54,7 @@ http://131.221.41.94/hls/canal2.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",CANAL 8 TV FHD
 https://movil.ejeserver.com/live/canal8tv.m3u8
 #EXTINF:-1 tvg-logo="https://canal9.cosespu.com/wp-content/uploads/2026/06/cropped-353056990_753895153410635_7320322375680532777_n-1024x375.jpg" group-title="COL",CANAL 9 FHD
-https://video2.lhdserver.es/canal9cosespu/live.m3u8
+https://lbgo.bozztv.com/ssh101/ssh101/envivo20262/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://www.canal12valledupar.com/assets/logoc.png" group-title="COL",CANAL 12 VALLEDUPAR
 http://181.78.8.199:8000/play/a0e4/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.canal14codazzi.com/wp-content/uploads/2025/12/cropped-CANAL-14-OK.png" group-title="COL",CANAL 14 FHD
@@ -60,7 +62,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/canal14codazzi/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",CANAL 55 TV TELEMORISCO FHD
 http://canal.mediaserver.com.co/live/telemorisco.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Caracol_Televisi%C3%B3n_%282019%29.svg/revision/latest?cb=20220705035124" group-title="COL",CARACOL FHD
-http://tv.redextv.com:55211/play/WOV8XU3me2mwW806sUTiQWc1LwIRyqVhTmtH7FDKe7M/ts
+http://181.78.21.171:8000/play/a073/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/da/CaracolHD2-2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="COL",CARACOL HD2
 http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/telepedia-es/images/3/3a/Caracol_Internacional.png/revision/latest?cb=20210827152615&path-prefix=es" group-title="COL",CARACOL INTERNACIONAL FHD
@@ -90,11 +92,11 @@ https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Distrito_Comedia_2022.png/revision/latest?cb=20260514013428" group-title="COL",DISTRITO COMEDIA FHD
 http://181.78.8.199:8000/play/a0c0/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/DSports.png/revision/latest?cb=20221114123400" group-title="COL",D SPORTS FHD
-http://cinemagold.org:8880/live/Casimiro6363/7273nrnnf/558622.m3u8
+http://magmas.xyz:80/live/2025BertMendoza/7HZW1VSBHQ/145401.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/DSports_2_2022.png/revision/latest?cb=20221115002249&path-prefix=es" group-title="COL",D SPORTS 2 FHD
-http://cinemagold.org:8880/live/Casimiro6363/7273nrnnf/50726.m3u8
+http://magmas.xyz:80/live/2025BertMendoza/7HZW1VSBHQ/145402.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/DSportsM%C3%A1s.png/revision/latest?cb=20221114124037" group-title="COL",D SPORTS + FHD
-http://cinemagold.org:8880/live/Casimiro6363/7273nrnnf/54472.m3u8
+http://magmas.xyz:80/live/2025BertMendoza/7HZW1VSBHQ/145403.m3u8
 #EXTINF:-1 tvg-logo="https://eduvision.com.co/wp-content/uploads/2021/07/cropped-logo_etdearadio-copia-2.png" group-title="COL",EDUVISIÓN FHD
 https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",EL MUNDO DEL CAMPO FHD
@@ -141,6 +143,8 @@ https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 #EXTINF:-1 tvg-logo="https://kanalddrama.com/images/logo.png" group-title="COL",KANAL D' DRAMA FHD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="COL",LA CANTINA DE MEMORIAS FHD
+http://tv.redextv.com:55211/play/WOV8XU3me2mwW806sUTiQdoeqrTVLxLsOwae1lDy_mg/ts
 #EXTINF:-1 tvg-logo="https://caracoltv.brightspotcdn.com/dims4/default/9a4a518/2147483647/strip/true/crop/1014x192+0+0/resize/951x180!/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fed%2F51%2Fcce149c3490684ae48a9a2248593%2Flogo-la-kalle-2.png" group-title="COL", LA KALLE FHD
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 tvg-logo="https://canalmci.com.co/wp-content/uploads/2026/08/1725913544925.png" group-title="COL",MCI TELEVISIÓN FHD
@@ -151,6 +155,10 @@ https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 https://movil.ejeserver.com/live/masmusica.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",MAS NORTE TV FHD
 https://live.arnoproducciones.com/hls/norte.m3u8
+#EXTINF:-1 tvg-logo="" group-title="COL",MEMORIAS DEL CORAZON FHD
+http://tv.redextv.com:55211/play/WOV8XU3me2mwW806sUTiQWlZ3x1LKADW3opOtwypWE4/ts
+#EXTINF:-1 tvg-logo="" group-title="COL",MEMORIAS TROPICAL FHD
+http://tv.redextv.com:55211/play/WOV8XU3me2mwW806sUTiQTTU2MYgPCQH7kkKFdkKkYc/ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/rarter/images/d/d7/Sksjksksksjsmsmmsmsm.png/revision/latest?cb=20240430152412" group-title="COL",MI MUSICA HITS FHD
 http://181.78.8.199:8000/play/a09u/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/rarter/images/2/22/Iskskskskakak.png/revision/latest?cb=20240430215639" group-title="COL",MI MUSICA POPULAR FHD
@@ -188,7 +196,7 @@ https://eu1.servers10.com:8081/heliconiaradiotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/Ranchenato.png/revision/latest?cb=20210517024555&path-prefix=es" group-title="COL",RANCHENATO FHD
 http://amo.com.es:8080/alexandra/alexandra/5422
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Canal_RCN_2023-present.svg/revision/latest?cb=20230702001117" group-title="COL",RCN FHD
-http://181.78.8.199:8000/play/a0az/index.m3u8
+http://181.78.21.171:8000/play/a072/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/RCNHD2-NewLogo2023.png/revision/latest?cb=20230623165814" group-title="COL",RCN FHD2
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUR4A3z0ctIswyCd93TuBQzJWIVE4Rq-hRqtLaso3WbQ&s=10" group-title="COL",RCN MÁS FHD
@@ -198,9 +206,9 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/NoticiasRCN2023.png/revision/latest?cb=20230727231600&path-prefix=es" group-title="COL",RCN NOTICIAS FHD
 https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67e6979de1de65be88aeb39f/?X-Plex-Token=zBXsxVNLkczFVyqfDaGK
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/RCNNuestraTeleInternacional_2023.png/revision/latest?cb=20240424223607" group-title="COL",RCN NUESTRATELE INTERNACIONAL FHD
-http://satel.lat:8080/CineViP/3Gf4n7D/1180
+http://satel.lat:8080/Pr3st0r30/UkmWBRMt30/1180
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/RedM%C3%A1s2019.png/revision/latest?cb=20190902150554" group-title="COL",REDMÁS TV FHD
-https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+http://tv.redextv.com:55211/play/WOV8XU3me2mwW806sUTiQdoxT56u3zud6vMPrmdE8Kc/ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/RumbaTV.jpg/revision/latest?cb=20180803143920" group-title="COL",RUMBA TV FHD
 http://181.78.8.199:8000/play/a0fy/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",SALSAGORDA TV HD
@@ -217,8 +225,6 @@ https://hvtraficonew.ddns.net/pastocnc3/cnc3/playlist.m3u8
 https://hvtraficonew.ddns.net/pastocnc2/cnc2/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",SON POPULAR FHD
 https://hvtraficonew.ddns.net/pastocnc7/cnc7/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="COL",SOONA TV FHD
-https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",SUPERMUSICA TV FHD
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/CanalSURAM.png/revision/latest?cb=20180709125659" group-title="COL",SURAM TV FHD
@@ -228,9 +234,9 @@ http://181.78.8.199:8000/play/a0dv/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Teleantioquia-2024Nuevo.png/revision/latest?cb=20240408150436" group-title="COL",TELEANTIOQUIA FHD
 http://wispcinema2.sytes.net:25461/play/4JBpyiW9Tv0zdoVf5s50UzKPLKHfq5Iwrrtw9ORMT0k/ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Telecaf%C3%A9_2020.svg/revision/latest?cb=20260429185402" group-title="COL",TELECAFÉ FHD
-http://satel.lat:8080/CineViP/3Gf4n7D/1305
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Telecaribe2026.svg/revision/latest?cb=20260117174349&path-prefix=es" group-title="COL",TELECARIBE
-http://satel.lat:8080/CineViP/3Gf4n7D/1307
+http://fivetv.org:25461/streamlive2026/uvM4jpv4VKPx/186538
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Telecaribe2026.svg/revision/latest?cb=20260117174349&path-prefix=es" group-title="COL",TELECARIBE FHD
+http://tuich.lat:2082/SKY49ebvfduerb4734/FcrGRRG6yAKU/2378
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b8/Telecaribe_Plus.png/revision/latest/scale-to-width-down/200?cb=20230612201049" group-title="COL",TELECARIBE PLUS FHD
 https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/Teleislas_2012.svg/revision/latest?cb=20170823230953" group-title="COL",TELEISLAS FHD
@@ -238,7 +244,7 @@ http://181.78.8.199:8000/play/a0dx/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",TELEMAR FHD
 https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Telemedell%C3%ADn_2020.svg/revision/latest?cb=20230914150817" group-title="COL",TELEMEDELLIN FHD
-http://satel.lat:8080/CineViP/3Gf4n7D/1321
+http://satel.lat:8080/Pr3st0r30/UkmWBRMt30/1321
 #EXTINF:-1 tvg-logo="https://telemocoa10.com/wp-content/uploads/2026/06/cropped-Logo_Canal_10-removebg-preview.png" group-title="COL",TELEMOCOA FHD
 https://live.amelbatv.co:81/telemocoalive/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9b/TeleNostalgia-2014.png/revision/latest?cb=20210517030638&path-prefix=es" group-title="COL",TELENOSTALGIA FHD
@@ -264,7 +270,7 @@ https://streaming5.globalhostla.com/rtplive/televillatv/chunklist_w1277030219.m3
 #EXTINF:-1 tvg-logo="https://canaltrece.com.co/wp-content/uploads/2024/03/logo-trece-blanco.png" group-title="COL",TRECE FHD
 https://liveingesta118.cdnmedia.tv/trecetvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",TROPICAL MUSIC TV FHD
-https://server80.servistreaming.com:3074/stream/play.m3u8
+https://server80.servistreaming.com:3074/live/tropicallive.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",TU UNIVERSO TV FHD
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/TVAgro_2003_1.png/revision/latest?cb=20170520163151" group-title="COL",TVAGRO FHD
@@ -276,7 +282,7 @@ https://eu1.servers10.com:8081/8072/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://unamiradaalcampo.com/wp-content/uploads/2021/10/cropped-LOGO-CANAL-UMC-BLANCO-6-768x414.png" group-title="COL",UMC FHD
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",VALLENATO INTERNACIONAL FHD
-https://server80.servistreaming.com:3884/stream/play.m3u8
+https://panel2.videocontentstreaming.com/live/e45b9cccb0abcc06d3d90e8daae27ca7.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",VEO TELEVISIÓN FHD
 https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",VEVO REGGAETON FHD
@@ -286,20 +292,30 @@ http://satel.lat:8080/CineViP/3Gf4n7D/1496
 #EXTINF:-1 tvg-logo="" group-title="COL",VIVE TV COLOMBIA FHD
 http://192.144.113.132:1935/live/ViveTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",WIN SPORTS FHD¹
-http://181.78.8.199:8000/play/a0cc/index.m3u8
+http://181.78.21.171:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",WIN SPORTS FHD²
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+http://181.78.8.199:8000/play/a0cc/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="COL",WIN SPORTS FHD³
-http://satel.lat:8080/CineViP/3Gf4n7D/540
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL¹ FHD
-http://magmas.xyz:80/live/2025BertMendoza/7HZW1VSBHQ/2684.ts
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL² FHD
-http://satel.lat:8080/CineViP/3Gf4n7D/537
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL³ FHD
-http://tv14s.xyz:8080/canglobaltv3/globe1344/320382
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL⁴ FHD
-http://allinonestream.xyz:82/6978346779/68708187/667842
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL⁵ FHD
-http://tuich.lat:2082/SKY49ebvfduerb4734/FcrGRRG6yAKU/15348
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c1/Win%2BF%C3%BAtbol.png/revision/latest?cb=20240816224615" group-title="COL",WIN + FUTBOL⁶ FHD
+http://181.78.8.199:8000/play/a0ic/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="COL",WIN SPORTS FHD⁴
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD¹
 http://181.78.21.171:8000/play/a07b/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD²
+http://190.60.57.58:8000/play/a0uk/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD³
+http://190.60.59.67:8000/play/a0ke
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁴
+http://klaratv.com/play/live.php?mac=00:1A:79:82:08:db&stream=145416&extension=ts
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁵
+http://velocitystreams.site:80/live/Chefjeffurso/Logan816/62004.ts
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁶
+http://tuich.lat:2082/SKY49ebvfduerb4734/FcrGRRG6yAKU/50262
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁷
+http://tv14s.xyz:8080/canglobaltv3/globe1344/320382
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁸
+http://allinonestream.xyz:82/6978346779/68708187/667842
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD⁹
+http://satel.lat:8080/Pr3st0r30/UkmWBRMt30/536
+#EXTINF:-1 tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COL",WIN + FUTBOL FHD¹⁰
+http://wispcinema2.sytes.net:25461/play/4JBpyiW9Tv0zdoVf5s50UxAPrdDrLPr-LuXyb65Q51g/ts
